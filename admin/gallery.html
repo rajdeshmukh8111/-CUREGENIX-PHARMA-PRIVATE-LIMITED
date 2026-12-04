@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery Management | Curegenix</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div class="admin-container">
+    <header class="admin-header">
+      <h1>Gallery Management</h1>
+      <button id="backBtn" type="button">Dashboard</button>
+    </header>
+
+    <main>
+      <h2>Upload New Gallery Image</h2>
+
+      <form id="galleryForm">
+        <label for="imageTitle">Image Title</label>
+        <input id="imageTitle" type="text" required maxlength="150">
+
+        <label for="imageDescription">Description</label>
+        <textarea id="imageDescription" rows="4" maxlength="1000"></textarea>
+
+        <label for="imageCategory">Category</label>
+        <input id="imageCategory" type="text" maxlength="100">
+
+        <label for="galleryImage">Choose Image</label>
+        <input id="galleryImage" type="file"
+          accept="image/jpeg,image/png,image/webp" required>
+
+        <label>
+          <input id="publishImage" type="checkbox">
+          Publish image immediately
+        </label>
+
+        <button id="uploadBtn" type="submit">Upload Image</button>
+      </form>
+
+      <p id="galleryMessage" role="status"></p>
+
+      <hr>
+
+      <h2>Existing Gallery Images</h2>
+      <div id="galleryList">Loading gallery...</div>
+    </main>
+  </div>
+
+  <script type="module" src="gallery.js"></script>
+</body>
+</html>
