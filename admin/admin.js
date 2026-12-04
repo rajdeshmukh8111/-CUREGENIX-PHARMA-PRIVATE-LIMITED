@@ -2,11 +2,13 @@
 import { supabase } from './supabase.js';
 
 const loginForm = document.getElementById('loginForm');
+console.log('CUREGENIX LOGIN JAVASCRIPT LOADED');
 const loginButton = document.getElementById('loginButton');
 const loginMessage = document.getElementById('loginMessage');
 
 loginForm.addEventListener('submit', async (event) => {
     event.preventDefault();
+    console.log('CUREGENIX LOGIN BUTTON CLICKED');
 
     const email = document.getElementById('email').value.trim();
     const password = document.getElementById('password').value;
