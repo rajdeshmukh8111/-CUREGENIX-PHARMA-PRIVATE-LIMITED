@@ -4,7 +4,7 @@ import { createClient } from
 
 // CUREGENIX SUPABASE CONNECTION
 
-const SUPABASE_URL = 'https://qdluetexvjpupwpmoswwt.supabase.co;
+const SUPABASE_URL = 'https://qdluetexvjpupwpmoswwt.supabase.co';
 
 const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_Ri58grJTyLfGN-0MALephQ_wN6liJSL';
 
