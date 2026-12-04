@@ -47,11 +47,11 @@ logoutBtn.addEventListener('click', async () => {
 });
 
 galleryBtn.addEventListener('click', () => {
-  message.textContent = 'Gallery management will be connected in the next step.';
+  window.location.href = './gallery.html';
 });
 
 productsBtn.addEventListener('click', () => {
-  message.textContent = 'Product management will be connected in the next step.';
+  window.location.href = './products.html';
 });
 
 checkAdminAccess();
