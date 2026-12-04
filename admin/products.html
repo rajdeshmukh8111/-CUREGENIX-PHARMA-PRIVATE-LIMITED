@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Management | Curegenix</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div class="admin-container">
+    <header class="admin-header">
+      <h1>Product Management</h1>
+      <button id="backBtn" type="button">Dashboard</button>
+    </header>
+
+    <main>
+      <h2>Add New Product</h2>
+
+      <form id="productForm">
+        <label for="productName">Product Name</label>
+        <input id="productName" type="text" required maxlength="200">
+
+        <label for="productCode">Product Code</label>
+        <input id="productCode" type="text" maxlength="100">
+
+        <label for="genericName">Generic Name</label>
+        <input id="genericName" type="text" maxlength="200">
+
+        <label for="productCategory">Category</label>
+        <input id="productCategory" type="text" maxlength="100">
+
+        <label for="dosageForm">Dosage Form</label>
+        <input id="dosageForm" type="text" maxlength="100">
+
+        <label for="strength">Strength</label>
+        <input id="strength" type="text" maxlength="100">
+
+        <label for="packSize">Pack Size</label>
+        <input id="packSize" type="text" maxlength="100">
+
+        <label for="productDescription">Description</label>
+        <textarea id="productDescription" rows="5" maxlength="2000"></textarea>
+
+        <label for="productImage">Product Image</label>
+        <input id="productImage" type="file"
+          accept="image/jpeg,image/png,image/webp">
+
+        <label>
+          <input id="publishProduct" type="checkbox">
+          Publish product immediately
+        </label>
+
+        <button id="saveProductBtn" type="submit">Save Product</button>
+      </form>
+
+      <p id="productMessage" role="status"></p>
+
+      <hr>
+
+      <h2>Existing Products</h2>
+      <div id="productList">Loading products...</div>
+    </main>
+  </div>
+
+  <script type="module" src="products.js"></script>
+</body>
+</html>
