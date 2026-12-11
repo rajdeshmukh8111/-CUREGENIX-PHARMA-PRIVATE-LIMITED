@@ -318,33 +318,58 @@
 
     <!-- CALL TO ACTION -->
 
-    <section class="cta-section">
 
-      <div class="container cta-inner">
+<!-- VIDEO BACKGROUND CONTACT SECTION -->
 
-        <div>
+<section class="cta-section video-cta">
 
-          <div class="eyebrow light">
-            <span></span>
-            LET'S CONNECT
-          </div>
+  <!-- Background video -->
+  <video
+    class="cta-background-video"
+    autoplay
+    muted
+    loop
+    playsinline
+    preload="metadata"
+    aria-hidden="true"
+    poster="assets/curegenix-logo.jpeg"
+  >
+    <source
+      src="assets/videos/healthcare-background.mp4"
+      type="video/mp4"
+    >
+  </video>
 
-          <h2>
-            Let's move healthcare<br>
-            <em>forward, together.</em>
-          </h2>
+  <!-- Dark overlay for text readability -->
+  <div class="cta-video-overlay"></div>
 
-        </div>
+  <div class="container cta-inner">
 
-        <a class="btn btn-light" href="contact.html">
-          Talk To Our Team ↗
-        </a>
+    <div class="cta-content">
 
-        <div class="cta-watermark">C</div>
-
+      <div class="eyebrow light">
+        <span></span>
+        LET'S CONNECT
       </div>
 
-    </section>
+      <h2>
+        Let's move healthcare<br>
+        <em>forward, together.</em>
+      </h2>
+
+    </div>
+
+    <a class="btn btn-light cta-video-button"
+       href="contact.html">
+      Talk To Our Team <span>↗</span>
+    </a>
+
+    <div class="cta-watermark">C</div>
+
+  </div>
+
+</section>
+
 
   </main>
 
