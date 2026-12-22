@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -24,7 +23,6 @@
   </div>
 
   <header class="site-header">
-
     <div class="container nav-wrap">
 
       <a class="brand" href="index.html">
@@ -47,7 +45,6 @@
       </nav>
 
     </div>
-
   </header>
 
   <main>
@@ -55,7 +52,6 @@
     <!-- CONTACT HERO -->
 
     <section class="page-hero">
-
       <div class="container">
 
         <div class="eyebrow">
@@ -74,7 +70,6 @@
         </p>
 
       </div>
-
     </section>
 
     <!-- CONTACT SECTION -->
@@ -103,25 +98,27 @@
             partnership enquiries.
           </p>
 
-         <div class="contact-detail">
-  <span>EMAIL</span>
-  <a href="mailto:info.curegenixpharma@gmail.com">
-    info.curegenixpharma@gmail.com
-  </a>
-</div>
-
-<div class="contact-detail">
-  <span>PHONE</span>
-  <a href="tel:+919932330111">
-    +91 9932330111
-  </a>
-</div>
           <div class="contact-detail">
+            <span>EMAIL</span>
+            <a href="mailto:info.curegenixpharma@gmail.com">
+              info.curegenixpharma@gmail.com
+            </a>
+          </div>
 
+          <div class="contact-detail">
+            <span>PHONE</span>
+            <a href="tel:+919932330111">
+              +91 9932330111
+            </a>
+          </div>
+
+          <div class="contact-detail">
             <span>OFFICE ADDRESS</span>
-
-            <b>•  8/2, Jhhilu Mistry Chawl, Ketkipada, Near Ganesh Mandir, Dahisar East, Mumbai, Maharashtra 400068.</b>
-
+            <b>
+              • 8/2, Jhhilu Mistry Chawl, Ketkipada,
+              Near Ganesh Mandir, Dahisar East,
+              Mumbai, Maharashtra 400068.
+            </b>
           </div>
 
         </div>
@@ -134,10 +131,16 @@
             Send an <em>Enquiry.</em>
           </h2>
 
-          <form class="contact-form" id="contactForm">
+          <!-- Replace YOUR_FORM_ID with your actual Formspree form ID -->
+
+          <form
+            class="contact-form"
+            id="contactForm"
+            action="https://formspree.io/f/YOUR_FORM_ID"
+            method="POST"
+          >
 
             <label>
-
               Your Name
 
               <input
@@ -145,12 +148,11 @@
                 name="name"
                 type="text"
                 placeholder="Enter your full name"
+                autocomplete="name"
               >
-
             </label>
 
             <label>
-
               Email Address
 
               <input
@@ -158,32 +160,31 @@
                 type="email"
                 name="email"
                 placeholder="you@example.com"
+                autocomplete="email"
               >
-
             </label>
 
             <label>
-
               Subject
 
-              <select name="subject">
+              <select name="subject" required>
 
-                <option>General Enquiry</option>
+                <option value="General Enquiry">General Enquiry</option>
 
-                <option>Product Enquiry</option>
+                <option value="Product Enquiry">Product Enquiry</option>
 
-                <option>Distribution / Business Partnership</option>
+                <option value="Distribution / Business Partnership">
+                  Distribution / Business Partnership
+                </option>
 
-                <option>Supplier Enquiry</option>
+                <option value="Supplier Enquiry">Supplier Enquiry</option>
 
-                <option>Other</option>
+                <option value="Other">Other</option>
 
               </select>
-
             </label>
 
             <label>
-
               Your Message
 
               <textarea
@@ -192,16 +193,32 @@
                 rows="5"
                 placeholder="Write your enquiry here..."
               ></textarea>
-
             </label>
 
+            <!-- Spam protection: hidden from genuine visitors -->
+
+            <input
+              type="text"
+              name="_gotcha"
+              style="display:none"
+              tabindex="-1"
+              autocomplete="off"
+            >
+
+            <input
+              type="hidden"
+              name="_subject"
+              value="New Website Enquiry - Curegenix Pharma"
+            >
+
             <button class="btn btn-primary" type="submit">
-              Prepare Email →
+              Send Enquiry →
             </button>
 
             <p class="form-note">
-              This form opens your email application.
-              It does not directly submit data to a server.
+              Your enquiry will be sent securely to the
+              Curegenix Pharma team. We look forward
+              to connecting with you.
             </p>
 
           </form>
