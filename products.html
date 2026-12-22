@@ -27,6 +27,93 @@
       margin-top: 14px;
     }
 
+    /* FOCUSED ON HEALTHCARE CARDS */
+
+    .healthcare-focus-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin: 35px 0 65px;
+    }
+
+    .healthcare-focus-card {
+      position: relative;
+      min-height: 280px;
+      padding: 30px;
+      border-radius: 9px;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      overflow: hidden;
+      transition: transform .35s ease, box-shadow .35s ease;
+      animation: productFadeUp .7s ease both;
+    }
+
+    .healthcare-focus-card:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 18px 35px rgba(20, 35, 50, .16);
+    }
+
+    .healthcare-focus-card.purple {
+      background: linear-gradient(120deg, #7920a5, #4d287f);
+    }
+
+    .healthcare-focus-card.green {
+      background: linear-gradient(120deg, #78c536, #279653);
+    }
+
+    .healthcare-focus-card.blue {
+      background: linear-gradient(120deg, #3568c9, #253f91);
+    }
+
+    .healthcare-focus-number {
+      position: absolute;
+      top: 18px;
+      right: 22px;
+      font-size: 13px;
+      font-weight: 700;
+      opacity: .7;
+    }
+
+    .healthcare-focus-icon {
+      font-size: 35px;
+      line-height: 1;
+      margin: 25px 0 18px;
+    }
+
+    .healthcare-focus-card h3 {
+      color: #fff;
+      font-family: 'Manrope', sans-serif;
+      font-size: 21px;
+      font-weight: 800;
+      line-height: 1.3;
+      margin-bottom: 12px;
+    }
+
+    .healthcare-focus-card p {
+      color: rgba(255,255,255,.9);
+      font-size: 13px;
+      line-height: 1.65;
+      margin: 0 0 20px;
+    }
+
+    .healthcare-focus-link {
+      color: #fff !important;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      margin-top: auto;
+      transition: opacity .3s ease;
+    }
+
+    .healthcare-focus-link:hover {
+      opacity: .75;
+      text-decoration: underline;
+    }
+
+    /* PRODUCT GRID */
+
     .product-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -149,13 +236,32 @@
       }
     }
 
+    /* RESPONSIVE DESIGN */
+
     @media (max-width: 950px) {
       .product-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
     }
 
+    @media (max-width: 850px) {
+      .healthcare-focus-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
     @media (max-width: 600px) {
+      .healthcare-focus-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-bottom: 45px;
+      }
+
+      .healthcare-focus-card {
+        min-height: 250px;
+        padding: 28px 25px;
+      }
+
       .product-grid {
         grid-template-columns: 1fr;
         gap: 20px;
@@ -174,12 +280,16 @@
 
 <body>
 
+  <!-- TOP BAR -->
+
   <div class="topbar">
     <div class="container topbar-inner">
       <span>Healthcare, with purpose.</span>
       <a href="contact.html">Connect with our team ↗</a>
     </div>
   </div>
+
+  <!-- HEADER -->
 
   <header class="site-header">
     <div class="container nav-wrap">
@@ -236,6 +346,8 @@
 
       <div class="container">
 
+        <!-- PORTFOLIO INTRO -->
+
         <div class="portfolio-intro">
 
           <div class="eyebrow">
@@ -255,9 +367,102 @@
 
         </div>
 
-        <div class="product-grid">
+        <!-- FOCUSED ON HEALTHCARE -->
 
-          <!-- PRODUCT 1 -->
+        <div class="section-heading">
+          <div>
+
+            <div class="eyebrow">
+              <span></span>
+              PRODUCT CATEGORIES
+            </div>
+
+            <h2>
+              Focused on <em>healthcare.</em>
+            </h2>
+
+          </div>
+        </div>
+
+        <div class="healthcare-focus-grid">
+
+          <!-- CARD 1: PHARMACEUTICAL PORTFOLIO -->
+
+          <article class="healthcare-focus-card purple">
+
+            <div class="healthcare-focus-number">01</div>
+
+            <div class="healthcare-focus-icon">✳</div>
+
+            <h3>
+              Pharmaceutical<br>
+              Portfolio
+            </h3>
+
+            <p>
+              Explore our pharmaceutical product range.
+            </p>
+
+            <a href="#product-list" class="healthcare-focus-link">
+              Product Enquiry ↗
+            </a>
+
+          </article>
+
+          <!-- CARD 2: THERAPEUTIC SEGMENTS -->
+
+          <article class="healthcare-focus-card green">
+
+            <div class="healthcare-focus-number">02</div>
+
+            <div class="healthcare-focus-icon">＋</div>
+
+            <h3>
+              Therapeutic<br>
+              Segments
+            </h3>
+
+            <p>
+              Product segment information will be added
+              after verification.
+            </p>
+
+            <a href="contact.html" class="healthcare-focus-link">
+              Know More ↗
+            </a>
+
+          </article>
+
+          <!-- CARD 3: BUSINESS ENQUIRIES -->
+
+          <article class="healthcare-focus-card blue">
+
+            <div class="healthcare-focus-number">03</div>
+
+            <div class="healthcare-focus-icon">◎</div>
+
+            <h3>
+              Business<br>
+              Enquiries
+            </h3>
+
+            <p>
+              Connect with us for business and distribution enquiries.
+            </p>
+
+            <a href="contact.html" class="healthcare-focus-link">
+              Contact Us ↗
+            </a>
+
+          </article>
+
+        </div>
+
+        <!-- PRODUCT CARDS -->
+
+        <div class="product-grid" id="product-list">
+
+          <!-- PRODUCT 1: MONTAIR-LX -->
 
           <article class="portfolio-card">
 
@@ -287,7 +492,7 @@
 
           </article>
 
-          <!-- PRODUCT 2 -->
+          <!-- PRODUCT 2: ACEKRON-SP -->
 
           <article class="portfolio-card">
 
@@ -318,7 +523,7 @@
 
           </article>
 
-          <!-- PRODUCT 3 -->
+          <!-- PRODUCT 3: RABICURE-DSR -->
 
           <article class="portfolio-card">
 
@@ -348,7 +553,7 @@
 
           </article>
 
-          <!-- PRODUCT 4 -->
+          <!-- PRODUCT 4: ACEKRON-P -->
 
           <article class="portfolio-card">
 
@@ -378,7 +583,7 @@
 
           </article>
 
-          <!-- PRODUCT 5 -->
+          <!-- PRODUCT 5: ALLECURE -->
 
           <article class="portfolio-card">
 
@@ -409,6 +614,8 @@
           </article>
 
         </div>
+
+        <!-- PRODUCT DISCLAIMER -->
 
         <div class="portfolio-note">
           <strong>Product information:</strong>
