@@ -1539,3 +1539,80 @@ body {
   }
 
 }
+/* =========================================
+   CUREGENIX - ALL PAGE VIDEO CTA BANNERS
+========================================= */
+
+.cta-section.video-cta {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #17183f;
+}
+
+/* Background video */
+
+.cta-section.video-cta .cta-background-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: -2;
+}
+
+/* Purple overlay */
+
+.cta-section.video-cta .cta-video-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+  background: linear-gradient(
+    90deg,
+    rgba(19, 20, 61, 0.94) 0%,
+    rgba(19, 20, 61, 0.80) 55%,
+    rgba(19, 20, 61, 0.65) 100%
+  );
+
+  pointer-events: none;
+}
+
+/* Keep CTA content above video */
+
+.cta-section.video-cta .cta-inner {
+  position: relative;
+  z-index: 1;
+}
+
+/* Preserve clickable buttons */
+
+.cta-section.video-cta a {
+  position: relative;
+  z-index: 2;
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+  .cta-section.video-cta .cta-video-overlay {
+    background: rgba(19, 20, 61, 0.82);
+  }
+
+  .cta-section.video-cta .cta-background-video {
+    object-position: center;
+  }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .cta-section.video-cta .cta-background-video {
+    display: none;
+  }
+
+  .cta-section.video-cta {
+    background: #17183f;
+  }
+}
