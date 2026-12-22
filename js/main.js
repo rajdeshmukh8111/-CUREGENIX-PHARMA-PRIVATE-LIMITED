@@ -1,3 +1,4 @@
+
 document.addEventListener("DOMContentLoaded", () => {
 
   /* MOBILE NAVIGATION */
@@ -71,31 +72,12 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  /* CONTACT FORM - PREPARE EMAIL */
-  const form = document.getElementById("contactForm");
-
-  if (form) {
-    form.addEventListener("submit", event => {
-      event.preventDefault();
-
-      const data = new FormData(form);
-
-      const recipient = "info.curegenixpharma@gmail.com";
-
-      const subject = encodeURIComponent(
-        `[Curegenix Website] ${data.get("subject")}`
-      );
-
-      const body = encodeURIComponent(
-        `Name: ${data.get("name")}\n` +
-        `Email: ${data.get("email")}\n\n` +
-        `Message:\n${data.get("message")}`
-      );
-
-      window.location.href =
-        `mailto:${recipient}?subject=${subject}&body=${body}`;
-    });
-  }
+  /*
+    CONTACT FORM:
+    No JavaScript submit handler here.
+    Formspree handles submission directly
+    through the form's action and method.
+  */
 
   /* HEADER SHADOW ON SCROLL */
   const header = document.querySelector(".site-header");
