@@ -1,1 +1,710 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Therapeutic Segments | Curegenix Pharma</title>
+
+  <link rel="icon" href="assets/curegenix-logo.jpeg">
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    .segment-intro {
+      max-width: 760px;
+      margin-bottom: 45px;
+    }
+
+    .segment-intro p {
+      color: #68747b;
+      line-height: 1.8;
+      margin-top: 15px;
+    }
+
+    .segment-overview {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin: 35px 0 65px;
+    }
+
+    .segment-overview-card {
+      padding: 28px;
+      border-radius: 12px;
+      color: white;
+      min-height: 190px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform .3s ease;
+    }
+
+    .segment-overview-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .segment-overview-card.purple {
+      background: linear-gradient(120deg, #7920a5, #4d287f);
+    }
+
+    .segment-overview-card.green {
+      background: linear-gradient(120deg, #78c536, #279653);
+    }
+
+    .segment-overview-card.blue {
+      background: linear-gradient(120deg, #3568c9, #253f91);
+    }
+
+    .segment-overview-card span {
+      font-size: 12px;
+      letter-spacing: 1.5px;
+      font-weight: 700;
+      opacity: .8;
+    }
+
+    .segment-overview-card h3 {
+      color: white;
+      font-family: 'Manrope', sans-serif;
+      font-size: 21px;
+      margin: 20px 0 8px;
+    }
+
+    .segment-overview-card p {
+      color: rgba(255,255,255,.9);
+      font-size: 13px;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .segment-product-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 25px;
+      margin-top: 35px;
+    }
+
+    .segment-product-card {
+      background: #fff;
+      border: 1px solid #e9edef;
+      border-radius: 15px;
+      overflow: hidden;
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+
+    .segment-product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 16px 35px rgba(20, 50, 60, .1);
+    }
+
+    .segment-product-image {
+      height: 235px;
+      padding: 20px;
+      background: #f3f6f7;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .segment-product-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .segment-product-content {
+      padding: 25px;
+    }
+
+    .segment-product-content .product-category {
+      display: inline-block;
+      color: #168d89;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .segment-product-content h3 {
+      font-family: 'Manrope', sans-serif;
+      font-size: 23px;
+      color: #172e3b;
+      margin-bottom: 18px;
+    }
+
+    .segment-detail {
+      padding: 15px 17px;
+      margin-bottom: 13px;
+      background: #f5f8f8;
+      border-radius: 8px;
+    }
+
+    .segment-detail strong {
+      display: block;
+      color: #173c4b;
+      font-size: 12px;
+      margin-bottom: 6px;
+    }
+
+    .segment-detail p {
+      color: #68747b;
+      font-size: 13px;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .segment-product-content .product-enquiry {
+      margin-top: 10px;
+      display: inline-flex;
+      padding: 12px 19px;
+      border-radius: 7px;
+      background: #173c4b;
+      color: white !important;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      transition: background .3s ease;
+    }
+
+    .segment-product-content .product-enquiry:hover {
+      background: #15918c;
+    }
+
+    .segment-information-note {
+      margin-top: 40px;
+      padding: 23px;
+      border-left: 4px solid #15918c;
+      background: #f3f8f7;
+      border-radius: 6px;
+      color: #66747c;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    .segment-information-note strong {
+      color: #173c4b;
+    }
+
+    .segment-contact {
+      margin-top: 55px;
+      padding: 35px;
+      border-radius: 12px;
+      background: #f3f5fc;
+      text-align: center;
+    }
+
+    .segment-contact h2 {
+      margin-bottom: 12px;
+    }
+
+    .segment-contact p {
+      color: #68747b;
+      line-height: 1.8;
+      margin-bottom: 22px;
+    }
+
+    @media (max-width: 800px) {
+      .segment-overview {
+        grid-template-columns: 1fr;
+      }
+
+      .segment-product-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .segment-overview-card {
+        min-height: 160px;
+      }
+
+      .segment-product-image {
+        height: 220px;
+      }
+
+      .segment-product-content {
+        padding: 21px;
+      }
+
+      .segment-contact {
+        padding: 26px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- TOP BAR -->
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Healthcare, with purpose.</span>
+      <a href="contact.html">Connect with our team ↗</a>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+
+      <a class="brand" href="index.html">
+        <img src="assets/curegenix-logo.jpeg" alt="Curegenix Logo">
+        <span>
+          <strong>CUREGENIX</strong>
+          <small>PHARMA PRIVATE LIMITED</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Open navigation">☰</button>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a class="active" href="products.html">Products</a>
+        <a href="gallery.html">Gallery</a>
+        <a class="nav-cta" href="contact.html">Contact Us ↗</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- PAGE HERO -->
+
+    <section class="page-hero">
+      <div class="container">
+
+        <div class="eyebrow">
+          <span></span>
+          THERAPEUTIC PORTFOLIO
+        </div>
+
+        <h1>
+          Therapeutic <em>Segments.</em>
+        </h1>
+
+        <p>
+          Explore the currently listed Curegenix pharmaceutical
+          portfolio, with product compositions and available
+          product information.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- INTRODUCTION -->
+
+    <section class="section">
+      <div class="container">
+
+        <div class="segment-intro">
+
+          <div class="eyebrow">
+            <span></span>
+            OUR PORTFOLIO
+          </div>
+
+          <h2>
+            Understanding our <em>product range.</em>
+          </h2>
+
+          <p>
+            Curegenix Pharma Private Limited presents its
+            pharmaceutical portfolio through a growing range
+            of listed products. This page provides an overview
+            of the available product names, dosage forms and
+            compositions for identification and business
+            enquiry purposes.
+          </p>
+
+        </div>
+
+        <!-- OVERVIEW CARDS -->
+
+        <div class="segment-overview">
+
+          <div class="segment-overview-card purple">
+            <span>01 / PORTFOLIO</span>
+            <div>
+              <h3>Product Information</h3>
+              <p>
+                Explore the currently listed pharmaceutical
+                products and their compositions.
+              </p>
+            </div>
+          </div>
+
+          <div class="segment-overview-card green">
+            <span>02 / COMPOSITION</span>
+            <div>
+              <h3>Composition Details</h3>
+              <p>
+                Review the composition information currently
+                available for each listed product.
+              </p>
+            </div>
+          </div>
+
+          <div class="segment-overview-card blue">
+            <span>03 / CONNECT</span>
+            <div>
+              <h3>Product Enquiries</h3>
+              <p>
+                Contact our team for product and business
+                related enquiries.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- PRODUCT DETAILS -->
+
+        <div class="section-heading">
+          <div>
+
+            <div class="eyebrow">
+              <span></span>
+              LISTED PRODUCTS
+            </div>
+
+            <h2>
+              Explore our <em>products.</em>
+            </h2>
+
+          </div>
+        </div>
+
+        <div class="segment-product-grid">
+
+          <!-- MONTAIR-LX -->
+
+          <article class="segment-product-card">
+
+            <div class="segment-product-image">
+              <img
+                src="assets/products/montair-lx.jpg"
+                alt="MONTAIR-LX product packaging"
+                loading="lazy">
+            </div>
+
+            <div class="segment-product-content">
+
+              <span class="product-category">Tablets</span>
+
+              <h3>MONTAIR-LX</h3>
+
+              <div class="segment-detail">
+                <strong>Composition</strong>
+                <p>
+                  Montelukast 10 mg +
+                  Levocetirizine 5 mg
+                </p>
+              </div>
+
+              <div class="segment-detail">
+                <strong>Dosage form</strong>
+                <p>Tablet</p>
+              </div>
+
+              <a class="product-enquiry" href="contact.html">
+                Product Enquiry ↗
+              </a>
+
+            </div>
+          </article>
+
+          <!-- ACEKRON-SP -->
+
+          <article class="segment-product-card">
+
+            <div class="segment-product-image">
+              <img
+                src="assets/products/acekron-sp.jpg"
+                alt="ACEKRON-SP product packaging"
+                loading="lazy">
+            </div>
+
+            <div class="segment-product-content">
+
+              <span class="product-category">Tablets</span>
+
+              <h3>ACEKRON-SP</h3>
+
+              <div class="segment-detail">
+                <strong>Composition</strong>
+                <p>
+                  Aceclofenac 100 mg +
+                  Paracetamol 325 mg +
+                  Serratiopeptidase 15 mg
+                </p>
+              </div>
+
+              <div class="segment-detail">
+                <strong>Dosage form</strong>
+                <p>Tablet</p>
+              </div>
+
+              <a class="product-enquiry" href="contact.html">
+                Product Enquiry ↗
+              </a>
+
+            </div>
+          </article>
+
+          <!-- RABICURE-DSR -->
+
+          <article class="segment-product-card">
+
+            <div class="segment-product-image">
+              <img
+                src="assets/products/rabicure-dsr.jpg"
+                alt="RABICURE-DSR product packaging"
+                loading="lazy">
+            </div>
+
+            <div class="segment-product-content">
+
+              <span class="product-category">Tablets</span>
+
+              <h3>RABICURE-DSR</h3>
+
+              <div class="segment-detail">
+                <strong>Composition</strong>
+                <p>
+                  Rabeprazole 20 mg +
+                  Domperidone 30 mg
+                </p>
+              </div>
+
+              <div class="segment-detail">
+                <strong>Dosage form</strong>
+                <p>Tablet</p>
+              </div>
+
+              <a class="product-enquiry" href="contact.html">
+                Product Enquiry ↗
+              </a>
+
+            </div>
+          </article>
+
+          <!-- ACEKRON-P -->
+
+          <article class="segment-product-card">
+
+            <div class="segment-product-image">
+              <img
+                src="assets/products/acekron-p.jpg"
+                alt="ACEKRON-P product packaging"
+                loading="lazy">
+            </div>
+
+            <div class="segment-product-content">
+
+              <span class="product-category">Tablets</span>
+
+              <h3>ACEKRON-P</h3>
+
+              <div class="segment-detail">
+                <strong>Composition</strong>
+                <p>
+                  Aceclofenac 100 mg +
+                  Paracetamol 325 mg
+                </p>
+              </div>
+
+              <div class="segment-detail">
+                <strong>Dosage form</strong>
+                <p>Tablet</p>
+              </div>
+
+              <a class="product-enquiry" href="contact.html">
+                Product Enquiry ↗
+              </a>
+
+            </div>
+          </article>
+
+          <!-- ALLECURE -->
+
+          <article class="segment-product-card">
+
+            <div class="segment-product-image">
+              <img
+                src="assets/products/allecure.jpg"
+                alt="ALLECURE product packaging"
+                loading="lazy">
+            </div>
+
+            <div class="segment-product-content">
+
+              <span class="product-category">Tablets</span>
+
+              <h3>ALLECURE</h3>
+
+              <div class="segment-detail">
+                <strong>Composition</strong>
+                <p>
+                  Cetirizine 10 mg +
+                  Levocetirizine 5 mg
+                </p>
+              </div>
+
+              <div class="segment-detail">
+                <strong>Dosage form</strong>
+                <p>Tablet</p>
+              </div>
+
+              <a class="product-enquiry" href="contact.html">
+                Product Enquiry ↗
+              </a>
+
+            </div>
+          </article>
+
+        </div>
+
+        <!-- INFORMATION NOTE -->
+
+        <div class="segment-information-note">
+          <strong>Important product information:</strong>
+          Product names, compositions and dosage forms are
+          displayed based on the currently listed portfolio.
+          Therapeutic classifications, approved indications,
+          prescribing information and other medical particulars
+          should be confirmed against the relevant approved
+          product documentation before publication.
+          Medicines should be used only under appropriate
+          healthcare professional guidance.
+        </div>
+
+        <!-- CONTACT -->
+
+        <div class="segment-contact">
+
+          <div class="eyebrow">
+            <span></span>
+            CONNECT WITH CUREGENIX
+          </div>
+
+          <h2>
+            Interested in our <em>portfolio?</em>
+          </h2>
+
+          <p>
+            For product information and business enquiries,
+            connect with the Curegenix Pharma team.
+          </p>
+
+          <a class="btn btn-primary" href="contact.html">
+            Contact Our Team ↗
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- VIDEO CTA -->
+
+    <section class="cta-section video-cta">
+
+      <video
+        class="cta-background-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        aria-hidden="true">
+
+        <source
+          src="assets/videos/healthcare-background.mp4"
+          type="video/mp4">
+
+      </video>
+
+      <div class="cta-video-overlay"></div>
+
+      <div class="container cta-inner">
+
+        <div class="cta-content">
+
+          <div class="eyebrow light">
+            <span></span>
+            BUSINESS ENQUIRIES
+          </div>
+
+          <h2>
+            Let's build<br>
+            <em>strong partnerships.</em>
+          </h2>
+
+        </div>
+
+        <a class="btn btn-light" href="contact.html">
+          Enquire Now ↗
+        </a>
+
+        <div class="cta-watermark"></div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer class="site-footer">
+
+    <div class="container footer-main">
+
+      <a class="brand footer-brand" href="index.html">
+        <img src="assets/curegenix-logo.jpeg" alt="Curegenix Logo">
+        <span>
+          <strong>CUREGENIX</strong>
+          <small>PHARMA PRIVATE LIMITED</small>
+        </span>
+      </a>
+
+      <p>
+        Thoughtful pharmaceutical marketing.<br>
+        Responsible healthcare partnerships.
+      </p>
+
+      <div class="footer-nav">
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+
+      <span>
+        © <span id="year"></span>
+        Curegenix Pharma Private Limited.
+      </span>
+
+      <span>All rights reserved.</span>
+
+    </div>
+
+  </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>
+
